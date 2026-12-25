@@ -51,6 +51,9 @@ a {
     align-items: center;
     justify-content: space-between;
     background-color:#5744a0;
+    position:sticky;
+    top:0px;
+    z-index:9999;
 }
 
 .logo {
@@ -1253,6 +1256,7 @@ a {
         flex-direction: column;
         text-align: center;
         padding: 22px 15px;
+        
     }
 
     .footer-copyright {
@@ -1305,6 +1309,9 @@ a {
     justify-content: space-between;
     align-items: center;
     gap: 20px;
+    position:fixed;
+    bottom:0px;
+    z-index:9999;
 }
 
 .footer-copyright {
