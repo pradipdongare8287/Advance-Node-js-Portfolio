@@ -1,0 +1,166 @@
+<%- include('Header.ejs') %>
+<section class="contact-section" id="contact">
+
+    <!-- CONTACT HEADING -->
+
+    <div class="contact-heading">
+
+        <h2>HERE'S A CONTACT FORM</h2>
+
+        <h3>Have Any Questions?</h3>
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Hendrerit condimentum turpis nisl sem, viverra habitasse
+            urna ante lobortis fermentum accumsan. Viverra habitasse
+            urna ante lobortis fermentum accumsan.
+        </p>
+
+    </div>
+
+
+    <!-- CONTACT FORM -->
+
+    <div class="contact-form-container">
+
+        <form class="contact-form">
+
+            <div class="contact-input-row">
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Email"
+                    required
+                >
+
+            </div>
+
+
+            <textarea
+                name="message"
+                placeholder="Message"
+                required
+            ></textarea>
+
+
+            <button type="submit" class="contact-send-btn">
+
+                SEND
+
+                <i class="fa-solid fa-angle-right"></i>
+
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- CONTACT INFORMATION -->
+
+    <div class="contact-info-container">
+
+        <!-- PHONE -->
+
+        <div class="contact-info-box">
+
+            <h4>
+                <i class="fa-solid fa-phone"></i>
+                MY PHONE
+            </h4>
+
+            <a href="tel:+881111222333">
+                (+881) 111 222 333
+            </a>
+
+        </div>
+
+
+        <!-- EMAIL -->
+
+        <div class="contact-info-box">
+
+            <h4>
+                <i class="fa-regular fa-envelope"></i>
+                MY EMAIL
+            </h4>
+
+            <a href="mailto:name@mydomain.com">
+                name@mydomain.com
+            </a>
+
+        </div>
+
+
+        <!-- ADDRESS -->
+
+        <div class="contact-info-box">
+
+            <h4>
+                <i class="fa-solid fa-location-dot"></i>
+                MY ADDRESS
+            </h4>
+
+            <p>
+                123 New York D Block 1100, 2011 USA
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= LOCATION MAP ================= -->
+
+<section class="map-section" id="contact">
+
+    <iframe
+        src="https://maps.google.com/maps?q=Irving%20Plaza%2C%20New%20York&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter-section">
+
+    <div class="newsletter-content">
+
+        <h2>
+            KEEP <strong>UP-TO-DATE</strong><br>
+            WITH WHAT I'M UP TO
+        </h2>
+
+        <form class="newsletter-form">
+
+            <input
+                type="email"
+                placeholder="Give me your Email"
+                required>
+
+            <button type="submit">
+                JOIN THE CLUB
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<%- include('Footer.ejs') %>
+
