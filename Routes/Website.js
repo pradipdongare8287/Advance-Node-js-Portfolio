@@ -3,8 +3,8 @@ const Website = express.Router()
 
 
 // ==========*** Midelware *** ==========  //
-    Website.use(express.static('public'))
-    Website.use(express.urlencoded({extended:true}))
+    // Website.use(express.static('public'))
+    // Website.use(express.urlencoded({extended:true}))
 //                                         //
 // ======================================  //
 
