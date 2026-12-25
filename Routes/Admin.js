@@ -2,8 +2,9 @@ import express from 'express'
 const Admin = express.Router()
 
 
+
 Admin.get('/',(req,res)=>{
-    res.send('Welcom To Admin Page')
+    res.render('Admin/index.ejs')
 })
 
 export default Admin
