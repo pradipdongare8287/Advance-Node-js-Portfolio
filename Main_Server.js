@@ -2,6 +2,10 @@ import express from 'express'
 import Admin from './Routes/Admin.js'
 import Website from './Routes/Website.js'
 
+
+    Website.use(express.static('public'))
+    Website.use(express.urlencoded({extended:true}))
+
 const Server = express()
 
 Server.use('/',Website)
