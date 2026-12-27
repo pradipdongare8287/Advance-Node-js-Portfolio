@@ -238,3 +238,91 @@
     }
   });
 })();
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    async function loadPage(url, pushHistory = true) {
+
+        try {
+            const response = await fetch(url);
+
+            if (!response.ok) {
+                throw new Error("Page load failed");
+            }
+
+            const html = await response.text();
+
+            const doc = new DOMParser()
+                .parseFromString(html, "text/html");
+
+            const newContent = doc.querySelector("#pageContent");
+            const currentContent = document.querySelector("#pageContent");
+
+            if (!newContent || !currentContent) {
+                window.location.href = url;
+                return;
+            }
+
+            // फक्त main content बदलणे
+            currentContent.innerHTML = newContent.innerHTML;
+
+            // URL बदलणे
+            if (pushHistory) {
+                history.pushState({}, "", url);
+            }
+
+            document.title = doc.title;
+
+            // Sidebar active menu
+            document.querySelectorAll(".sidebar-nav .nav-link")
+                .forEach(link => {
+                    link.classList.toggle(
+                        "active",
+                        link.pathname === window.location.pathname
+                    );
+                });
+
+        } catch (error) {
+            console.error(error);
+            window.location.href = url;
+        }
+    }
+
+    // Sidebar click
+    document.querySelectorAll(".sidebar-nav .nav-link")
+        .forEach(link => {
+
+            link.addEventListener("click", (e) => {
+
+                if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+
+                if (!link.pathname.startsWith("/admin")) return;
+
+                e.preventDefault();
+
+                loadPage(link.href);
+
+            });
+
+        });
+
+    // Browser Back / Forward
+    window.addEventListener("popstate", () => {
+        loadPage(window.location.href, false);
+    });
+
+});
+
+document.querySelectorAll(".dropdown-toggle").forEach(function (dropdown) {
+
+    dropdown.addEventListener("click", function (e) {
+
+        e.preventDefault();
+
+        this.nextElementSibling.classList.toggle("show");
+
+        this.querySelector(".dropdown-arrow").classList.toggle("rotate");
+
+    });
+
+});

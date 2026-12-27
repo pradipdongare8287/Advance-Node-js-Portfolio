@@ -986,7 +986,14 @@ html[data-theme="dark"] .profile-button .avatar-sm {
 .admin-footer {
   padding: 1.1rem 0 1.35rem;
   color: var(--admin-muted);
+  /* color:red; */
+  background-color:#dde6ee;
+  position:fixed;
+  bottom:0px;
+  z-index:9999;
   font-size: 0.9rem;
+  width:100%;
+
 }
 
 .admin-footer .container-fluid {
@@ -1615,4 +1622,28 @@ html[data-theme="dark"] {
 .sidebar-footer {
   border-top-color: var(--admin-sidebar-border);
   color: var(--admin-sidebar-text);
+}
+
+.slider-submenu {
+    display: none;
+    padding-left: 25px;
+    margin:5px;
+}
+
+.slider-submenu .nav-link {
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.slider-submenu.show {
+    display: block;
+}
+
+.dropdown-arrow {
+    margin-left:30px;
+    transition: transform 0.3s;
+}
+
+.dropdown-arrow.rotate {
+    transform: rotate(180deg);
 }

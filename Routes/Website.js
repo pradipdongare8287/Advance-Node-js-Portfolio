@@ -46,4 +46,5 @@ Website.get('/blog',(req,res)=>{
 Website.get('/contact',(req,res)=>{
     res.render('Website/Contact.ejs')
 })
+
 export default Website
