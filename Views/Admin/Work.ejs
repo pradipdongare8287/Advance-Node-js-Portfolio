@@ -1,2 +1,51 @@
 <%- include('Header.ejs') %>
+
+<div class="work-form-container">
+
+    <h2>Add Work Experience</h2>
+
+    <form action="/add_work" method="POST" enctype="multipart/form-data">
+
+        <div class="work-horizontal-form">
+
+            <div class="form-group">
+                <label>Company Logo</label>
+                <input type="file" name="company_logo" accept="image/*" required>
+            </div>
+
+            <div class="form-group">
+                <label>Company Name</label>
+                <input type="text" name="company_name"
+                    placeholder="Company Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Working From</label>
+                <input type="date" name="working_from" required>
+            </div>
+
+            <div class="form-group">
+                <label>Working To</label>
+                <input type="date" name="working_to">
+            </div>
+
+            <div class="form-group">
+                <label>Heading</label>
+                <input type="text" name="heading"
+                    placeholder="Job Title" required>
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea name="description" rows="1"
+                    placeholder="Description" required></textarea>
+            </div>
+
+        </div>
+
+        <button type="submit">Add Work Experience</button>
+
+    </form>
+
+</div>
 <%- include('Footer.ejs') %>

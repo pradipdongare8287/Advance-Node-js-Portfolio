@@ -1,2 +1,75 @@
 <%- include('Header.ejs') %>
+
+<div class="about-form-card" style="margin-bottom:100px;">
+
+    <div class="about-form-header">
+        <div>
+            <h2>About Information</h2>
+            <p>Manage your about section content and social profiles.</p>
+        </div>
+        <i class="bi bi-person-lines-fill"></i>
+    </div>
+
+    <form action="/admin/about" method="POST">
+
+        <div class="about-section-title">
+            <i class="bi bi-card-text"></i>
+            <span>Basic Information</span>
+        </div>
+
+        <div class="about-input-group">
+            <label>About Heading</label>
+            <input type="text" name="about_heading" placeholder="e.g. About Me">
+        </div>
+
+        <div class="about-input-group">
+            <label>Mini Sub Heading</label>
+            <input type="text" name="mini_sub_heading" placeholder="e.g. Know More About Me">
+        </div>
+
+        <div class="about-input-group">
+            <label>About Message</label>
+            <textarea name="about_message" rows="5"
+                placeholder="Write something about yourself..."></textarea>
+        </div>
+
+        <div class="about-section-title social-title">
+            <i class="bi bi-share"></i>
+            <span>Social Media Profiles</span>
+        </div>
+
+        <div class="social-input-grid">
+
+            <div class="about-input-group">
+                <label><i class="bi bi-facebook"></i> Facebook</label>
+                <input type="url" name="facebook" value="pradipdonagrefacebook.com" placeholder="https://facebook.com/">
+            </div>
+
+            <div class="about-input-group">
+                <label><i class="bi bi-twitter-x"></i> Twitter</label>
+                <input type="url" name="twitter" placeholder="https://twitter.com/">
+            </div>
+
+            <div class="about-input-group">
+                <label><i class="bi bi-linkedin"></i> LinkedIn</label>
+                <input type="url" name="linkedin" placeholder="https://linkedin.com/">
+            </div>
+
+            <div class="about-input-group">
+                <label><i class="bi bi-instagram"></i> Instagram</label>
+                <input type="url" name="instagram" placeholder="https://instagram.com/">
+            </div>
+
+        </div>
+
+        <div class="about-form-footer">
+            <button type="submit">
+                <i class="bi bi-check2-circle"></i>
+                Save About Information
+            </button>
+        </div>
+
+    </form>
+</div>
+
 <%- include('Footer.ejs') %>

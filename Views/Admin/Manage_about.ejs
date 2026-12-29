@@ -1,0 +1,33 @@
+<%- include('Header.ejs') %>
+<div style="display:flex;align-items:center;height:50px;background:;justify-content:center;">
+    <h4 style="text-align:center;font-weight:bold;margin:15px;background-color:#5241b3;display:block;padding:3px;margin-bottom:;border-radius:30px;margin-top:50px;color:white;box-shadow:0px 0px 5px 5px black;">Manage Skills</h4>
+</div>
+
+<table class="skill-table" style="margin-top:40px;">
+    <thead>
+        <tr>
+            <th>Technology Name</th>
+            <th>Percentage</th>
+            <th>Progress Bar</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+            <tr>
+                <td>Node.js / Express.js</td>
+
+                <td>20</td>
+
+                <td>
+                    <div class="skill-progress">
+                        <div class="progress-fill"
+                            style="width:50%;">
+                        </div>
+                    </div>
+                </td>
+            </tr>
+     
+    </tbody>
+</table>
+<%- include('Footer.ejs') %>

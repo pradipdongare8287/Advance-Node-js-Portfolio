@@ -1,0 +1,92 @@
+<%- include('Header.ejs') %>
+
+<div class="manage-portfolio-card">
+
+    <div class="manage-portfolio-header">
+        <div>
+            <h2>Manage Portfolio</h2>
+            <p>Manage all your portfolio projects here.</p>
+        </div>
+
+        <a href="/admin/portfolio" class="add-portfolio-btn">
+            <i class="fa fa-plus"></i> Add Portfolio
+        </a>
+    </div>
+
+    <div class="portfolio-table-wrapper">
+        <table class="portfolio-table">
+
+            <thead>
+                <tr>
+                    <th>Sr.No</th>
+                    <th>Project Image</th>
+                    <th>Project Heading</th>
+                    <th>Project Link</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+
+                    <td>
+                        <img src="/images/project1.jpg" class="portfolio-project-img">
+                    </td>
+
+                    <td>E-Commerce Website</td>
+
+                    <td>
+                        <a href="https://example.com" target="_blank" class="project-link">
+                            <i class="fa fa-external-link"></i> View Project
+                        </a>
+                    </td>
+
+                    <td>
+                        <div class="portfolio-actions">
+                            <a href="#" class="portfolio-edit-btn" title="Edit">
+                                <i class="fa fa-pencil"></i>
+                            </a>
+
+                            <a href="#" class="portfolio-delete-btn" title="Delete">
+                                <i class="fa fa-trash"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+
+                    <td>
+                        <img src="/images/project2.jpg" class="portfolio-project-img">
+                    </td>
+
+                    <td>Billing Software</td>
+
+                    <td>
+                        <a href="https://example.com" target="_blank" class="project-link">
+                            <i class="fa fa-external-link"></i> View Project
+                        </a>
+                    </td>
+
+                    <td>
+                        <div class="portfolio-actions">
+                            <a href="#" class="portfolio-edit-btn" title="Edit">
+                                <i class="fa fa-pencil"></i>
+                            </a>
+
+                            <a href="#" class="portfolio-delete-btn" title="Delete">
+                                <i class="fa fa-trash"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<%- include('Footer.ejs') %>

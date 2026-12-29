@@ -1,0 +1,104 @@
+<%- include('Header.ejs') %>
+
+<div class="manage-service-card">
+
+    <div class="manage-service-header">
+        <div>
+            <h2>Manage Services</h2>
+            <p>View, edit and manage all your services.</p>
+        </div>
+
+        <a href="/admin/service" class="add-service-btn">
+            <i class="fa fa-plus"></i> Add Service
+        </a>
+    </div>
+
+    <div class="service-table-wrapper">
+        <table class="service-table">
+
+            <thead>
+                <tr>
+                    <th>Sr.No</th>
+                    <th>Service Logo</th>
+                    <th>Service Heading</th>
+                    <th>Description</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>
+                        <div class="service-logo-box">
+                            <i class="fa fa-code"></i>
+                        </div>
+                    </td>
+                    <td>Web Development</td>
+                    <td class="service-description">
+                        Creating modern and responsive websites for businesses.
+                    </td>
+                    <td>
+                        <div class="service-actions">
+                            <a href="#" class="edit-btn">
+                                <i class="fa fa-pencil"></i>
+                            </a>
+                            <a href="#" class="delete-btn">
+                                <i class="fa fa-trash"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>
+                        <div class="service-logo-box">
+                            <i class="fa fa-paint-brush"></i>
+                        </div>
+                    </td>
+                    <td>Graphic Design</td>
+                    <td class="service-description">
+                        Professional graphic designing and creative branding solutions.
+                    </td>
+                    <td>
+                        <div class="service-actions">
+                            <a href="#" class="edit-btn">
+                                <i class="fa fa-pencil"></i>
+                            </a>
+                            <a href="#" class="delete-btn">
+                                <i class="fa fa-trash"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>
+                        <div class="service-logo-box">
+                            <i class="fa fa-mobile"></i>
+                        </div>
+                    </td>
+                    <td>App Development</td>
+                    <td class="service-description">
+                        Building user-friendly mobile applications.
+                    </td>
+                    <td>
+                        <div class="service-actions">
+                            <a href="#" class="edit-btn">
+                                <i class="fa fa-pencil"></i>
+                            </a>
+                            <a href="#" class="delete-btn">
+                                <i class="fa fa-trash"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+</div>
+<%- include('Footer.ejs') %>
