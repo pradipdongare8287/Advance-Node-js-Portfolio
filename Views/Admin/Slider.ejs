@@ -1,3 +1,52 @@
 <%- include('Header.ejs') %>
+    <div class="slider-form-container">
+    <h2>Update Slider</h2>
 
+    <form action="/update_slider" method="POST" enctype="multipart/form-data" style="margin-bottom:100px;">
+
+        <div class="slider-horizontal-form">
+
+            <div class="slider-form-group">
+                <label>Slider Image</label>
+                <input type="file" name="slider_image" accept="image/*">
+            </div>
+
+            <div class="slider-form-group">
+                <label>Old Image</label>
+                <img src="na.jpg" style="height:120px,width;height:110px;"/>
+            </div>
+
+            <div class="slider-form-group">
+                <label>Heading</label>
+                <input type="text" name="heading" placeholder="Enter Heading" required>
+            </div>
+
+            <div class="slider-form-group">
+                <label>LinkedIn URL</label>
+                <input type="url" name="linkedin" placeholder="Enter LinkedIn URL">
+            </div>
+
+            <div class="slider-form-group">
+                <label>Instagram URL</label>
+                <input type="url" name="instagram" placeholder="Enter Instagram URL">
+            </div>
+
+            <div class="slider-form-group">
+                <label>Twitter URL</label>
+                <input type="url" name="twitter" placeholder="Enter Twitter URL">
+            </div>
+
+            <div class="slider-form-group">
+                <label>Facebook URL</label>
+                <input type="url" name="facebook" placeholder="Enter Facebook URL">
+            </div>
+
+        </div>
+
+        <button type="submit" class="slider-submit-btn">
+            Update Slider
+        </button>
+
+    </form>
+</div>
 <%- include('Footer.ejs') %>

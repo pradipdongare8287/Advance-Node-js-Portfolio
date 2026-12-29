@@ -1,0 +1,79 @@
+<%- include('Header.ejs') %>
+
+<div class="manage-client-card">
+
+    <div class="manage-client-header">
+        <div>
+            <h2>Manage Clients</h2>
+            <p>View and manage all your clients.</p>
+        </div>
+
+        <a href="/admin/client" class="add-client-btn">
+            <i class="fa fa-plus"></i> Add Client
+        </a>
+    </div>
+
+    <div class="client-table-wrapper">
+        <table class="client-table">
+
+            <thead>
+                <tr>
+                    <th>Sr.No</th>
+                    <th>Client Logo</th>
+                    <th>Client Name</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+
+                    <td>
+                        <img src="/images/client1.png" class="client-logo-img">
+                    </td>
+
+                    <td>ABC Technologies</td>
+
+                    <td>
+                        <div class="client-actions">
+                            <a href="#" class="client-edit-btn">
+                                <i class="fa fa-pencil"></i>
+                            </a>
+
+                            <a href="#" class="client-delete-btn">
+                                <i class="fa fa-trash"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+
+                    <td>
+                        <img src="/images/client2.png" class="client-logo-img">
+                    </td>
+
+                    <td>XYZ Solutions</td>
+
+                    <td>
+                        <div class="client-actions">
+                            <a href="#" class="client-edit-btn">
+                                <i class="fa fa-pencil"></i>
+                            </a>
+
+                            <a href="#" class="client-delete-btn">
+                                <i class="fa fa-trash"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<%- include('Footer.ejs') %>

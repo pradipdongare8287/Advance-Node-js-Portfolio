@@ -1,2 +1,37 @@
 <%- include('Header.ejs') %>
+
+<div class="client-form-card">
+
+    <div class="client-form-header">
+        <div>
+            <h2>Add New Client</h2>
+            <p>Add your client logo and company name.</p>
+        </div>
+        <i class="fa fa-users"></i>
+    </div>
+
+    <form action="/admin/client" method="POST" enctype="multipart/form-data">
+
+        <div class="client-input-group">
+            <label>Client Logo</label>
+            <input type="file" name="client_logo" accept="image/*">
+            <small>Upload client company logo.</small>
+        </div>
+
+        <div class="client-input-group">
+            <label>Client Name</label>
+            <input type="text" name="client_name"
+                placeholder="Enter Client Name">
+        </div>
+
+        <div class="client-form-footer">
+            <button type="submit">
+                <i class="fa fa-plus-circle"></i>
+                Add Client
+            </button>
+        </div>
+
+    </form>
+</div>
+
 <%- include('Footer.ejs') %>

@@ -1,0 +1,41 @@
+<%- include('Header.ejs') %>
+    <div class="contact-form-container">
+    <h2>Update Map & Contact Details</h2>
+
+    <form action="/update_contact" method="POST">
+
+        <div class="contact-horizontal-form">
+
+            <div class="contact-form-group">
+                <label>Update Map (Google Map URL)</label>
+                <input type="url" name="map_url"
+                    placeholder="Enter Google Map Embed URL" required>
+            </div>
+
+            <div class="contact-form-group">
+                <label>Update Email</label>
+                <input type="email" name="email"
+                    placeholder="Enter Email Address" required>
+            </div>
+
+            <div class="contact-form-group">
+                <label>Update Address</label>
+                <textarea name="address" rows="2"
+                    placeholder="Enter Address" required></textarea>
+            </div>
+
+            <div class="contact-form-group">
+                <label>Update Mobile</label>
+                <input type="tel" name="mobile"
+                    placeholder="Enter Mobile Number" required>
+            </div>
+
+        </div>
+
+        <button type="submit" class="contact-submit-btn">
+            Update Contact Details
+        </button>
+
+    </form>
+</div>
+<%- include('Footer.ejs') %>

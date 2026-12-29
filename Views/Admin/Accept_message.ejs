@@ -1,0 +1,40 @@
+<%- include('Header.ejs') %>
+
+
+<div class="message-table-container">
+    <h2>Manage Messages</h2>
+
+    <table class="message-table">
+        <thead>
+            <tr>
+                <th>Sr.No</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Message</th>
+                <th>Message Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+           
+                <tr>
+                    <td>1</td>
+                    <td>Pradip Dongare</td>
+                    <td>pradip@gmail.com</td>
+                    <td class="message-text">Demo</td>
+                    <td><span style="padding:4px;background-color:rgba(53, 204, 16, 0.3);border-radius:60px;font-size:14px;color:green;">
+                        Accept
+                    </span></td>
+                    <td>
+                        <div class="message-actions">
+                            <button class="action-btn pending-btn">Pending</button>
+                            <button class="action-btn reject-btn">Reject</button>
+                        </div>
+                    </td>
+                </tr>
+          
+        </tbody>
+    </table>
+</div>
+<%- include('Footer.ejs') %>

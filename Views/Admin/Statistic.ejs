@@ -1,2 +1,34 @@
 <%- include('Header.ejs') %>
+<div class="statistics-form-container">
+
+    <h2>Add Statistics</h2>
+
+    <form action="/add_statistics" method="POST" enctype="multipart/form-data">
+
+        <div class="statistics-horizontal-form">
+
+            <div class="form-group">
+                <label>Award Logo</label>
+                <input type="file" name="award_logo" accept="image/*" required>
+            </div>
+
+            <div class="form-group">
+                <label>Award Count</label>
+                <input type="number" name="award_count"
+                    placeholder="Enter Award Count" min="0" required>
+            </div>
+
+            <div class="form-group">
+                <label>Award For</label>
+                <input type="text" name="award_for"
+                    placeholder="Enter Award Title" required>
+            </div>
+
+        </div>
+
+        <button type="submit">Add Statistics</button>
+
+    </form>
+
+</div>
 <%- include('Footer.ejs') %>

@@ -1,2 +1,47 @@
 <%- include('Header.ejs') %>
+
+<div class="service-form-card">
+
+    <div class="service-form-header">
+        <div>
+            <h2>Add New Service</h2>
+            <p>Add your service details and icon.</p>
+        </div>
+        <i class="fa fa-rocket"></i>
+    </div>
+
+    <form action="/admin/service" method="POST">
+
+        <div class="service-input-group">
+            <label>Service Logo (Font Awesome Class)</label>
+            <div class="service-icon-input">
+                <i class="fa fa-icons"></i>
+                <input type="text" name="service_logo"
+                    placeholder="e.g. fa fa-code">
+            </div>
+            <small>Enter Font Awesome class name. Example: fa fa-laptop</small>
+        </div>
+
+        <div class="service-input-group">
+            <label>Service Heading</label>
+            <input type="text" name="service_heading"
+                placeholder="Enter Service Heading">
+        </div>
+
+        <div class="service-input-group">
+            <label>Service Description</label>
+            <textarea name="service_description" rows="5"
+                placeholder="Write service description..."></textarea>
+        </div>
+
+        <div class="service-form-footer">
+            <button type="submit">
+                <i class="fa fa-plus-circle"></i>
+                Add Service
+            </button>
+        </div>
+
+    </form>
+</div>
+
 <%- include('Footer.ejs') %>
